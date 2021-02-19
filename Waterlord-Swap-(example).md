@@ -1,5 +1,3 @@
-# An example swap for waterlord.
-
 ```lua
 function oath.swaps.waterlord(event, arg)
   if oath.pause or not oath.active("waterlord") then return end

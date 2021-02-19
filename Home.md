@@ -1,5 +1,15 @@
 # Oath
 
+## Config
+
+### oath.time
+ - Time before a class is automatically "undetected".
+ - Default: 12 seconds.
+
+### oath.swaps
+ - Table containing functions for swapping afflictions. 
+ - Example swap for waterlord is included in the package.
+
 ## Tables
 
 ### oath.affs

@@ -1,5 +1,3 @@
-# Oath
-
 ## Config
 
 ### oath.time
